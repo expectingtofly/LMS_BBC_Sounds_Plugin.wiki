@@ -24,7 +24,7 @@ Once installed BBC Sounds will be available from the "My Apps" section in the me
 
 ### Logging In
 
-Before you can use the BBC Sounds  you will need to log in with your BBC Account.  This is the same BBC account that you use to log into BBC Sounds on the website or app, (or that you use for BBC Iplayer on your tv).  
+Before you can use the BBC Sounds plugin you will need to log in with your BBC Account.  This is the same BBC account that you use to log into BBC Sounds on the website or mobile app, (or that you use for BBC IPlayer on your tv).  
 
 If you do not have a BBC Account you can register for an account [here](https://account.bbc.com/register).
 
@@ -35,6 +35,27 @@ Alternatively, on the Material Skin, you can select BBC Sounds from the plugin s
 
 The BBC servers provides the plugin with a token that will be valid for a couple of years.  Your credentials are only used for the initial login and are not stored, so you will need to login again when that token expires.
 
+## Listening to Content
+Once you are up and running you can explore the BBC sounds menus to find content to listen to.  The organisation of the menu should be familiar to you if you have used the [BBC Sounds Website](https://www.bbc.co.uk/sounds) of BBC Sounds mobile app.
+The following highlights information specific to BBC Sounds on LMS :
+
+### Live Radio
+You can access live radio by selecting "Stations and Schedules from the top menu.  Select the station you want to listen to, the live station is at the top of the schedule list.
+From here you When you listen to a live station, the plugin provides the currently broadcast as a "track" to your squeezebox player.  Details about the current programe are displayed as if it were a "track".  Also, all the standard controls are available to navigate around the programme.
+![Live Radio Controls](http://www.expectingtofly.co.uk/wiki_images/Screenshot%202020-12-08%20at%2018.00.41.png)
+On your radio or controller you can :
+
+* press "<<" to start listening at the start of the current programme
+* Press ">>" to return to the live.
+* Pres the rewind button (or fast forward) to seek a specific point in the current programme that is being broadcast.
+* Pressing pause will pause the current live broadcast, un-pausing will continue listening from the point you paused.
+
+If you are listening live (without rewind or after a pause) then the currently playing music information is displayed.
+
+
+## Donations
+The BBC Sounds LMS plugin is completely free and open source, it has been developed for fun and my own use.  No donation is expected.   However, if you find it useful and feel the need, you can buy me a coffee via the link below:
+[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/X8X02V4LF)
 
 
 
