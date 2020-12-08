@@ -41,8 +41,10 @@ The following highlights information specific to BBC Sounds on LMS :
 
 ### Live Radio
 You can access live radio by selecting "Stations and Schedules from the top menu.  Select the station you want to listen to, the live station is at the top of the schedule list.
-From here you When you listen to a live station, the plugin provides the currently broadcast as a "track" to your squeezebox player.  Details about the current programe are displayed as if it were a "track".  Also, all the standard controls are available to navigate around the programme.
-![Live Radio Controls](http://www.expectingtofly.co.uk/wiki_images/Screenshot%202020-12-08%20at%2018.00.41.png)
+From here you you  start listening or add the station to your favourites.
+
+When you listen to a live station, the plugin provides the currently broadcast programme as a "track" to your squeezebox player.  Details about the current programe are displayed as if it were a "track".  Also, all the standard controls are available to navigate around the programme, including rewinding/seeking.
+![Live Radio Controls](images/live.png)
 On your radio or controller you can :
 
 * press "<<" to start listening at the start of the current programme
@@ -50,13 +52,28 @@ On your radio or controller you can :
 * Pres the rewind button (or fast forward) to seek a specific point in the current programme that is being broadcast.
 * Pressing pause will pause the current live broadcast, un-pausing will continue listening from the point you paused.
 
-If you are listening live (without rewind or after a pause) then the currently playing music information is displayed.
+When listening live, information about the currently playing music is also displayed.
+
+### On-Demand Audio
+Exploring the menu you will find their are various methods of finding a playable programmes within the plugin.  These include :
+
+* Browsing the station schedules to find a programe broadcast at a specific time
+* Searching for the programme using the search option
+* Selecting a programme in "My sounds" from your subscriptions and bookmarks
+* Browsing the categories
+
+Selecting a playable item results in the following menu:
+![Live Radio Controls](images/playmenu.png)
+
 
 
 ## Donations
 The BBC Sounds LMS plugin is completely free and open source, it has been developed for fun and my own use.  No donation is expected.   However, if you find it useful and would like to, you can buy me a coffee via the link below:
 
 [![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/X8X02V4LF)
+
+
+
 
 
 
