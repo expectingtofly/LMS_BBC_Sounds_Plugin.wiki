@@ -54,7 +54,8 @@ If you are listening live (without rewind or after a pause) then the currently p
 
 
 ## Donations
-The BBC Sounds LMS plugin is completely free and open source, it has been developed for fun and my own use.  No donation is expected.   However, if you find it useful and feel the need, you can buy me a coffee via the link below:
+The BBC Sounds LMS plugin is completely free and open source, it has been developed for fun and my own use.  No donation is expected.   However, if you find it useful and would like to, you can buy me a coffee via the link below:
+
 [![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/X8X02V4LF)
 
 
