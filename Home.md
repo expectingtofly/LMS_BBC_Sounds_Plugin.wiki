@@ -12,6 +12,12 @@ The BBC Sounds plugin aims to provide the BBC Sounds experience on your Squeezeb
 * A list of Recommended listening based on your account
 * Browsing of content by category.
 
+## Getting Started
+
+### Installing
+You will need an LMS install version 7.9.1 or higher (7.9.3 recommended)
+
+The plugin can be installed from the standard list of "3rd Party Plugins".  You can access it from the "plugins" sections of settings of your LMS.   Alternatively,  if you use the [Material Skin](https://github.com/CDrummond/lms-material), by selecting Server Settings (Ctrl + E) and selecting plugins. 
 
 
 
