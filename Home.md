@@ -29,7 +29,7 @@ If you do not have a BBC Account you can register for an account [here](https://
 
 To log into the plugin go to the advanced section of settings on your LMS installation and select BBC Sounds.  From there you can enter your email address and password and the plugin will use them to log into your BBC Account.  
 
-Alternatively, on the Material Skin, you can select BBC Sounds from the plugin section of  " "Server settings"  (ctrl + e).
+Alternatively, on the Material Skin, you can select BBC Sounds from the plugin section of "Server settings"  (ctrl + e).
 
 The BBC servers provides the plugin with a token that will be valid for a couple of years.  Your credentials are only used for the initial login and are not stored, so you will need to login again when that token expires.
 
