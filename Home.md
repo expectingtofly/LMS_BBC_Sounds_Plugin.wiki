@@ -15,9 +15,10 @@ The BBC Sounds plugin aims to provide the BBC Sounds experience on your Squeezeb
 ## Getting Started
 
 ### Installing
-You will need an LMS install version 7.9.1 or higher (7.9.3 recommended)
+You will need an LMS installation of version 7.9.1 or higher (7.9.3 recommended)
 
-The plugin can be installed from the standard list of "3rd Party Plugins".  You can access it from the "plugins" sections of settings of your LMS.   Alternatively,  if you use the [Material Skin](https://github.com/CDrummond/lms-material), by selecting Server Settings (ctrl + e) and selecting plugins. 
+The plugin can be installed from the standard list of "3rd Party Plugins".  You can install plugins from the "plugins" sections of settings (typically `http://<your server>:9000/settings/index.html` ) of your LMS installation.  
+Alternatively,  if you use the [Material Skin](https://github.com/CDrummond/lms-material), by selecting Server Settings (ctrl + e) and selecting plugins. 
 
 Once installed BBC Sounds will be available from the "My Apps" section in the menu on your Squeezebox controller
 
@@ -27,7 +28,8 @@ Before you can use the BBC Sounds  you will need to log in with your BBC Account
 
 If you do not have a BBC Account you can register for an account [here](https://account.bbc.com/register).
 
-To log into the plugin go to the advanced section of settings on your LMS installation and select BBC Sounds.  From there you can enter your email address and password and the plugin will use them to log into your BBC Account.  
+
+To log into the plugin go to the advanced section of settings (typically `http://<your server>:9000/settings/index.html`) on your LMS installation and select BBC Sounds.  From there you can enter your email address and password and the plugin will use them to log into your BBC Account.  
 
 Alternatively, on the Material Skin, you can select BBC Sounds from the plugin section of "Server settings"  (ctrl + e).
 
