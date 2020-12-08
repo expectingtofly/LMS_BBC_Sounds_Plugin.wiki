@@ -1,6 +1,6 @@
 # BBC Sounds Plugin for Logitech Media Server
 ## What is the BBC Sounds Plugin?
-The BBC Sounds plugin aims to provide the BBC Sounds experience on your Squeezebox devices.   It provides the following BBC Sounds services
+The BBC Sounds plugin aims to provide the BBC Sounds experience on your Squeezebox devices.   It provides the following BBC Sounds services :
 
 * Search of BBC Sounds archive
 * Access to "My Sounds"
@@ -8,7 +8,7 @@ The BBC Sounds plugin aims to provide the BBC Sounds experience on your Squeezeb
 * Access to 30 day schedules for catch up listening on all networks.
 * Access to the "Daily Picks" and promoted content
 * Access to the Featured Podcasts section
-* Access to the Music Mixes categorised by "mood
+* Access to the Music Mixes categorised by "mood"
 * A list of Recommended listening based on your account
 * Browsing of content by category.
 
@@ -55,7 +55,7 @@ On your radio or controller you can :
 When listening live, information about the currently playing music is also displayed.
 
 ### On-Demand Audio
-Exploring the menu you will find their are various methods of finding a playable programmes within the plugin.  These include :
+Exploring the menu you will find there are various methods of finding a playable programmes within the plugin.  These include :
 
 * Browsing the station schedules to find a programe broadcast at a specific time.  Schedules from up to 30 days are available for all stations.
 * Searching for the programme using the search option
@@ -81,6 +81,12 @@ Sometimes the BBC provides a spotify link to the currently playing music.  If it
 Selecting this will open the Spotify track in the Spotty plugin.
 
 ## Trouble Shooting
+### No Audio
+The plugin provides the highest bitrate audio that the BBC makes available in your region (usually 320kbps in the UK, 96kbps outside the UK) in AAC format.  Most BBC content is in a 48000 sample rate.  If your squeezebox player cannot support this format, your LMS server should automatically transcode it (into FLAC format by default).  If it is not working for you, update your server to the latest version of LMS.  In particular versions below 7.9.3 of LMS are known to be problematic.
+
+If your player is having problem with the (slightly) unusual sample rate of 48000, try selecting the "hide sample rate from LMS" in the BBC Sounds preference settings, this can help with the transcoding of specific players.
+
+You can also ask for help [on the forum](https://forums.slimdevices.com/showthread.php?113045-Announce-BBC-Sounds-Plugin).
 
 ## Donations
 The BBC Sounds LMS plugin is completely free and open source, it has been developed for fun and my own use.  No donation is expected.   However, if you find it useful and would like to, you can buy me a coffee via the link below:
