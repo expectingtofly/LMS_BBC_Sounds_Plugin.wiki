@@ -57,7 +57,7 @@ When listening live, information about the currently playing music is also displ
 ### On-Demand Audio
 Exploring the menu you will find their are various methods of finding a playable programmes within the plugin.  These include :
 
-* Browsing the station schedules to find a programe broadcast at a specific time
+* Browsing the station schedules to find a programe broadcast at a specific time.  Schedules from up to 30 days are available for all stations.
 * Searching for the programme using the search option
 * Selecting a programme in "My sounds" from your subscriptions and bookmarks
 * Browsing the categories
@@ -65,16 +65,22 @@ Exploring the menu you will find their are various methods of finding a playable
 Selecting a playable item results in the following menu:
 ![Live Radio Controls](images/playmenu.png)
 
-* "Play" is the playable audio, you can add this to your playlist or play immediately in the normal way.
+* "Play" is the playable audio, you can add this to your playlist or play immediately in the normal way.  The item will be standard playable audio on your squeezebox.
 * "All Episodes" will display a menu showing all the available episodes for the series or podcast for the item.
 * "Bookmark" will bookmark the specific episode, making the episode available from "Bookmarks" in the "My Sounds" menu. This bookmark will also be available in your account on the website and the BBC Sounds mobile app.
 * "Subcribe" will allow you to follow the podcast/series that the programme is part of. It will be available from "Subcriptions" in the "My Sounds" menu.  This wil also add it to your subscriptions on the website and BBC Sounds mobile app.
 * "Tracklist" displays a menu of music tracks in the programme (if there are any).  You can select a music track and it will start the programme at appropriate point it is played in the programme.
 
-When playing any on-demand audio, the plugin sends "heartbeat" information to your bbc account every minute or so, allowing you to have a record of what you have played, and be able to continue listening if you stop part way through.  This can be seen in the "Recently Played" menu in "My Sounds".  You can also continue listening by accessing "Recently Played" on the website or BBC Sounds mobile app.  This is also true of programmes listened the on the website/app, you can continue listening on LMS from the same menu.
+When playing any on-demand audio, the plugin sends "heartbeat" information to your bbc account every minute or so, allowing you to have a record of what you have played, and be able to continue listening if you stop part way through.  This can be seen in the "Recently Played" menu in "My Sounds".  You can also continue listening by accessing "Recently Played" on the website or BBC Sounds mobile app.  This is also true of programmes listened to on the website/app, you can continue listening on LMS from the same menu.
 
+## Other Features
+### Spotify Link
+Sometimes the BBC provides a spotify link to the currently playing music.  If it does, and you have the [Spotty Plugin](https://github.com/michaelherger/Spotty-Plugin) installed, then there is a context menu will be available of "BBC Sounds Now Playing on Spotify"
+![Live Radio Controls](images/spotify.png)
 
+Selecting this will open the Spotify track in the Spotty plugin.
 
+## Trouble Shooting
 
 ## Donations
 The BBC Sounds LMS plugin is completely free and open source, it has been developed for fun and my own use.  No donation is expected.   However, if you find it useful and would like to, you can buy me a coffee via the link below:
