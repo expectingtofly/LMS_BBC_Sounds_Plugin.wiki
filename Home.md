@@ -4,13 +4,13 @@ The BBC Sounds plugin aims to provide the BBC Sounds experience on your Squeezeb
 
 * Search of BBC Sounds archive
 * Access to "My Sounds"
-* Access to all the live networks.  National and Local.
-* Access to 30 day schedules for catch up listening on all networks.
+* Access to all the live networks.  National and Local
+* Access to 30 day schedules for catch up listening on all networks
 * Access to the "Daily Picks" and promoted content
 * Access to the Featured Podcasts section
 * Access to the Music Mixes categorised by "mood"
 * A list of Recommended listening based on your account
-* Browsing of content by category.
+* Browsing of content by category
 
 ## Getting Started
 
@@ -65,7 +65,7 @@ Exploring the menu you will find there are various methods of finding a playable
 Selecting a playable item results in the following menu:
 ![Live Radio Controls](images/playmenu.png)
 
-* "Play" is the playable audio, you can add this to your playlist or play immediately in the normal way.  The item will be standard playable audio on your squeezebox.
+* "Play" menu item is the playable audio, you can add this to your playlist or play immediately in the normal way.  The item will be standard playable audio on your squeezebox.
 * "All Episodes" will display a menu showing all the available episodes for the series or podcast for the item.
 * "Bookmark" will bookmark the specific episode, making the episode available from "Bookmarks" in the "My Sounds" menu. This bookmark will also be available in your account on the website and the BBC Sounds mobile app.
 * "Subcribe" will allow you to follow the podcast/series that the programme is part of. It will be available from "Subcriptions" in the "My Sounds" menu.  This wil also add it to your subscriptions on the website and BBC Sounds mobile app.
@@ -89,7 +89,7 @@ If your player is having problem with the (slightly) unusual sample rate of 4800
 You can also ask for help [on the forum](https://forums.slimdevices.com/showthread.php?113045-Announce-BBC-Sounds-Plugin).
 
 ## Donations
-The BBC Sounds LMS plugin is completely free and open source, it has been developed for fun and my own use.  No donation is expected.   However, if you find it useful and would like to, you can buy me a coffee via the link below:
+The BBC Sounds LMS plugin is completely free and open source, it has been developed for fun and my own use, with the hope it would be useful to others.  No donation is expected.   However, if you find it useful and would like to, you can buy me a coffee via the link below:
 
 [![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/X8X02V4LF)
 
