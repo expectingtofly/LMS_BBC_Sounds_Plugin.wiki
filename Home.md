@@ -71,7 +71,7 @@ Selecting a playable item results in the following menu:
 * "Subcribe" will allow you to follow the podcast/series that the programme is part of. It will be available from "Subcriptions" in the "My Sounds" menu.  This wil also add it to your subscriptions on the website and BBC Sounds mobile app.
 * "Tracklist" displays a menu of music tracks in the programme (if there are any).  You can select a music track and it will start the programme at the appropriate point it is played in the programme.
 
-When playing any on-demand audio, the plugin sends "heartbeat" information to your bbc account every minute or so, allowing you to have a record of what you have played, and be able to continue listening if you stop part way through.  This can be seen in the "Recently Played" menu in "My Sounds".  You can also continue listening by accessing "Recently Played" on the website or BBC Sounds mobile app.  This is also true of programmes listened to on the website/app, you can continue listening on LMS from the same menu.
+When playing any on-demand audio, the plugin sends "heartbeat" information to your BBC account every minute or so, allowing you to have a record of what you have played, and be able to continue listening if you stop part way through.  This can be seen in the "Continue Listening" menu in "My Sounds".  You can also continue listening by accessing "Continue Listening" on the website or BBC Sounds mobile app.  This is also true of programmes listened to on the website/app, you can continue listening on LMS from the same menu.
 
 ## Other Features
 ### Spotify Link
