@@ -80,6 +80,13 @@ Sometimes the BBC provides a spotify link to the currently playing music.  If it
 
 Selecting this will open the Spotify track in the Spotty plugin.
 
+### Global Search
+BBC Sounds is a category on the LMS global search.  You can therefore search by typing into your LMS search and BBC sounds will be a selectable option.  For example, on the Material Skin, this would be as follows :
+![Global search](images/search.png)
+
+The global search provides finer grained search options than within the plugin, giving you the option to search just for "shows" or "episodes" or in both.
+
+
 ## Trouble Shooting
 ### No Audio
 The plugin provides the highest bitrate audio that the BBC makes available in your region (usually 320kbps in the UK, 96kbps outside the UK) in AAC format.  Most BBC content is in a 48000 sample rate.  If your squeezebox player cannot support this format, your LMS server should automatically transcode it (into FLAC format by default).  If it is not working for you, update your server to the latest version of LMS.  In particular versions below 7.9.3 of LMS are known to be problematic.
