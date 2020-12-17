@@ -80,6 +80,13 @@ Sometimes the BBC provides a spotify link to the currently playing music.  If it
 
 Selecting this will open the Spotify track in the Spotty plugin.
 
+### Preferences
+There are a set of preference choices available on the Advanced->BBC Sounds settings on the LMS settings : 
+* Show in "Radio" menu.  :  This enables you to move BBC Sounds to the "Radio" menu.  The default is the "My Apps" menu.
+* Alternate Showing Track Info : You can set the feature where the track info is displayed alternating with the programme info in the title.  The default is on.
+* Alternate Showing Track Image : You can set the feature where the track image is displayed alternating with the programme image.  The default is on.
+
+
 ### Global Search
 BBC Sounds is a category on the LMS global search.  You can therefore search by typing into your LMS search and BBC sounds will be a selectable option.  For example, on the Material Skin, this would be as follows :
 ![Global search](images/search.png)
