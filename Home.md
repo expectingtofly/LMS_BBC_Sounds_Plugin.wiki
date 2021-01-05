@@ -82,9 +82,16 @@ Selecting this will open the Spotify track in the Spotty plugin.
 
 ### Preferences
 There are a set of preference choices available on the Advanced->BBC Sounds settings on the LMS settings : 
-* Show in "Radio" menu.  :  This enables you to move BBC Sounds to the "Radio" menu.  The default is the "My Apps" menu.
-* Alternate Showing Track Info : You can set the feature where the track info is displayed alternating with the programme info in the title.  The default is on.
-* Alternate Showing Track Image : You can set the feature where the track image is displayed alternating with the programme image.  The default is on.
+![Preferences](images/preferences.png)
+* Menu Location.  :  This enables you to move BBC Sounds to the "Radio" menu.  The default is the "My Apps" menu.
+* Track Information Dispaly : There are a number of ways you can control how track information is displayed :
+  *  Show track information in line one.  This will place the track information in line one when a track is playing.  By default it will alternate with the programe title every 30 seconds or so.
+  *  Show track image.  If available, this will show the track image.  As with the title, by default this will alternate with the programme image around every 30 seconds.
+  *  Persist track information.  Turn this on in conjunction with either of the items above will keep the title information on display while the track is playing.  It prevents the 30 second alternating with the programme title.
+  *  Always show track information in line 3.  By default the plugin will always place the track information in line three of the display while the track is playing, you can turn that off with this option.
+* Clear Search History.  Selecting this and pressing save settings will clear the entire search history from the search menu
+* Advanced settings.  See below for troubleshooting to see if you need to make any changes within the advanced settings area.
+
 
 
 ### Global Search
