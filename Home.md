@@ -83,14 +83,29 @@ Selecting this will open the Spotify track in the Spotty plugin.
 ### Preferences
 There are a set of preference choices available on the Advanced->BBC Sounds settings on the LMS settings : 
 ![Preferences](images/preferences.png)
-* Menu Location.  :  This enables you to move BBC Sounds to the "Radio" menu.  The default is the "My Apps" menu.
-* Track Information Dispaly : There are a number of ways you can control how track information is displayed :
-  *  Show track information in line one.  This will place the track information in line one when a track is playing.  By default it will alternate with the programe title every 30 seconds or so.
-  *  Show track image.  If available, this will show the track image.  As with the title, by default this will alternate with the programme image around every 30 seconds.
-  *  Persist track information.  Turn this on in conjunction with either of the items above will keep the title information on display while the track is playing.  It prevents the 30 second alternating with the programme title.
-  *  Always show track information in line 3.  By default the plugin will always place the track information in line three of the display while the track is playing, you can turn that off with this option.
-* Clear Search History.  Selecting this and pressing save settings will clear the entire search history from the search menu
-* Advanced settings.  See below for troubleshooting to see if you need to make any changes within the advanced settings area.
+* Menu Location :  This enables you to move BBC Sounds to the "Radio" menu.  The default is the "My Apps" menu.
+* Track Information Display : You can control what is displayed in each of the 3 lines of the now playing screen.  Each line can contain one of these items, selectable from a drop down list:
+
+  |Option |Description|
+  |-------|-------------|
+  |Programme title alternating with track playing| Displays the programme title alternating with the current track title around every 30 seconds.  When no track is playing the programme title will be displayed.|
+  |Programme title, track title when track playing |Displays the Programme title when no track is playing, the track title will be displayed for the duration the track is playing.|
+  |Programme title only| The programme title only will be displayed in the line|
+  |Track title only| The track title only will be displayed in the line.  When no track is playing the line will be blank.|
+  |Programme description| The programme description will be displayed in the line.|
+  |Blank| The display line will be left blank.|
+
+
+* There is also an option to control the image that is displayed when a programme is displayed: 
+
+  |Option|Description|
+  |------|------------|
+  |Programme image only| The programme image is always displayed when the programme is playing|
+  |Programme image alternating with track image| Displays the programme image alternating with the current track image around every 30 seconds.  When no track is playing the programme image will be displayed.|
+  |Programme image, track image when track playing | Displays the Programme image when no track is playing, the track image will be displayed for the duration the track is playing.|
+
+* Clear Search History :  Selecting this and pressing save settings will clear the entire search history from the search menu
+* Advanced settings :  See below for troubleshooting to see if you need to make any changes within the advanced settings area.
 
 
 
