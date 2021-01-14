@@ -89,7 +89,7 @@ There are a set of preference choices available on the Advanced->BBC Sounds sett
   |Option |Description|
   |-------|-------------|
   |Programme title alternating with track playing| Displays the programme title alternating with the current track title around every 30 seconds.  When no track is playing the programme title will be displayed.|
-  |Programme title, track title when track playing |Displays the Programme title when no track is playing, the track title will be displayed for the duration the track is playing.|
+  |Programme title, track title when track playing |Displays the Programme title when no track is playing, the track title will be displayed for the duration a track is playing.|
   |Programme title only| The programme title only will be displayed in the line|
   |Track title only| The track title only will be displayed in the line.  When no track is playing the line will be blank.|
   |Programme description| The programme description will be displayed in the line.|
@@ -102,7 +102,7 @@ There are a set of preference choices available on the Advanced->BBC Sounds sett
   |------|------------|
   |Programme image only| The programme image is always displayed when the programme is playing|
   |Programme image alternating with track image| Displays the programme image alternating with the current track image around every 30 seconds.  When no track is playing the programme image will be displayed.|
-  |Programme image, track image when track playing | Displays the Programme image when no track is playing, the track image will be displayed for the duration the track is playing.|
+  |Programme image, track image when track playing | Displays the programme image when no track is playing, the track image will be displayed for the duration a track is playing.|
 
 * Clear Search History :  Selecting this and pressing save settings will clear the entire search history from the search menu
 * Advanced settings :  See below for troubleshooting to see if you need to make any changes within the advanced settings area.
