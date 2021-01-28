@@ -68,8 +68,9 @@ Selecting a playable item results in the following menu:
 * "Play" menu item is the playable audio, you can add this to your playlist or play immediately in the normal way.  The item will be standard playable audio on your squeezebox.
 * "All Episodes" will display a menu showing all the available episodes for the series or podcast for the item.
 * "Bookmark" will bookmark the specific episode, making the episode available from "Bookmarks" in the "My Sounds" menu. This bookmark will also be available in your account on the website and the BBC Sounds mobile app.
-* "Subcribe" will allow you to follow the podcast/series that the programme is part of. It will be available from "Subcriptions" in the "My Sounds" menu.  This wil also add it to your subscriptions on the website and BBC Sounds mobile app.
+* "Subscribe" will allow you to follow the podcast/series that the programme is part of. It will be available from "Subcriptions" in the "My Sounds" menu.  This wil also add it to your subscriptions on the website and BBC Sounds mobile app.
 * "Tracklist" displays a menu of music tracks in the programme (if there are any).  You can select a music track and it will start the programme at the appropriate point it is played in the programme.
+* "Synopsis" provides a detailed description of the programme.
 
 When playing any on-demand audio, the plugin sends "heartbeat" information to your BBC account every minute or so, allowing you to have a record of what you have played, and be able to continue listening if you stop part way through.  This can be seen in the "Continue Listening" menu in "My Sounds".  You can also continue listening by accessing "Continue Listening" on the website or BBC Sounds mobile app.  This is also true of programmes listened to on the website/app, you can continue listening on LMS from the same menu.
 
@@ -79,6 +80,11 @@ Sometimes the BBC provides a spotify link to the currently playing music.  If it
 ![Live Radio Controls](images/spotify.png)
 
 Selecting this will open the Spotify track in the Spotty plugin.
+
+### Info Menu
+From the info (context menu) when playing an on demand audio stream you can access:
+* The "Tracklist" (if available) of the current programme.
+* You can "Bookmark Episode" of the currenlty playing stream, it will then be accessable from "Bookmarks" in the My Sounds menu.
 
 ### Preferences
 There are a set of preference choices available on the Advanced->BBC Sounds settings on the LMS settings : 
