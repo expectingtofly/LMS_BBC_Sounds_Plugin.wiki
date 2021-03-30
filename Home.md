@@ -51,6 +51,7 @@ On your radio or controller you can :
 * Press ">>" to return to the live.
 * Pres the rewind button (or fast forward) to seek a specific point in the current programme that is being broadcast.
 * Pressing pause will pause the current live broadcast, un-pausing will continue listening from the point you paused.
+* Pressing :thumbsup: (thumbs up) will bookmark the programme for listening to later from your My Sounds->Bookmarks list.
 
 When listening live, information about the currently playing music is also displayed.
 
@@ -110,6 +111,9 @@ There are a set of preference choices available on the Advanced->BBC Sounds sett
   |Programme image alternating with track image| Displays the programme image alternating with the current track image around every 30 seconds.  When no track is playing the programme image will be displayed.|
   |Programme image, track image when track playing | Displays the programme image when no track is playing, the track image will be displayed for the duration a track is playing.|
 
+* Now Playing Buttons :  Selecting this will provide bookmark and subscribe buttons on the now playing screen of your controller as a :thumbsup: and :heart: respectively.  This is on by default.
+* Playable Item Menu Behaviour : Selecting this will enable any playable item that is navigated to within the plugin menu will be seen as playable by your controller and the controller should present a play or add to playlist option on the item.  This removes the need to go into the items play menu and selecting "play" to play the item. This is off by default.
+![Playable Item](images/playableitem.png)
 * Clear Search History :  Selecting this and pressing save settings will clear the entire search history from the search menu
 * Advanced settings :  See below for troubleshooting to see if you need to make any changes within the advanced settings area.
 
