@@ -44,7 +44,7 @@ You can access live radio by selecting "Stations and Schedules from the top menu
 From here you you  start listening or add the station to your favourites.
 
 When you listen to a live station, the plugin provides the currently broadcast programme as a "track" to your squeezebox player.  Details about the current programe are displayed as if it were a "track".  Also, all the standard controls are available to navigate around the programme, including rewinding/seeking.
-![Live Radio Controls](images/live.png)
+![Live Radio Controls](images/live_new.png)
 On your radio or controller you can :
 
 * press "<<" to start listening at the start of the current programme
@@ -64,7 +64,7 @@ Exploring the menu you will find there are various methods of finding a playable
 * Browsing the categories
 
 Selecting a playable item results in the following menu:
-![Live Radio Controls](images/playmenu.png)
+![Live Radio Controls](images/play_menu.png)
 
 * "Play" menu item is the playable audio, you can add this to your playlist or play immediately in the normal way.  The item will be standard playable audio on your squeezebox.
 * "All Episodes" will display a menu showing all the available episodes for the series or podcast for the item.
@@ -89,7 +89,7 @@ From the info (context menu) when playing an on demand audio stream you can acce
 
 ### Preferences
 There are a set of preference choices available on the Advanced->BBC Sounds settings on the LMS settings : 
-![Preferences](images/preferences.png)
+![Preferences](images/preferences_new.png)
 * Menu Location :  This enables you to move BBC Sounds to the "Radio" menu.  The default is the "My Apps" menu.
 * Track Information Display : You can control what is displayed in each of the 3 lines of the now playing screen.  Each line can contain one of these items, selectable from a drop down list:
 
