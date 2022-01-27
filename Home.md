@@ -43,9 +43,10 @@ The following highlights information specific to BBC Sounds on LMS :
 You can access live radio by selecting "Stations and Schedules from the top menu.  Select the station you want to listen to, the live station is at the top of the schedule list.
 From here you you  start listening or add the station to your favourites.
 
-When you listen to a live station, the plugin provides the currently broadcast programme as a "track" to your squeezebox player.  Details about the current programe are displayed as if it were a "track".  You can pause and rewind live radio in the context of the current programme.  You can do this using the standard LMS controls,
+When you listen to a live station, the plugin provides the currently broadcast programme as a "track" to your squeezebox player.  Details about the current programe are displayed as if it were a "track".  You can pause and rewind live radio within the current live programme.  You can do this using the standard LMS controls.
 
 ![Live Radio Controls](images/live_new.png)
+
 On your radio or controller you can :
 
 * press "<<" to start listening at the start of the current programme
