@@ -36,14 +36,15 @@ Alternatively, on the Material Skin, you can select BBC Sounds from the plugin s
 The BBC servers provides the plugin with a token that will be valid for a couple of years.  Your credentials are only used for the initial login and are not stored, so you will need to login again when that token expires.
 
 ## Listening to Content
-Once you are up and running you can explore the BBC sounds menus to find content to listen to.  The organisation of the menu should be familiar to you if you have used the [BBC Sounds Website](https://www.bbc.co.uk/sounds) of BBC Sounds mobile app.
+Once you are up and running you can explore the BBC sounds menus to find content to listen to.  The organisation of the menu should be familiar to you if you have used the [BBC Sounds Website](https://www.bbc.co.uk/sounds) or the BBC Sounds mobile app.
 The following highlights information specific to BBC Sounds on LMS :
 
 ### Live Radio
 You can access live radio by selecting "Stations and Schedules from the top menu.  Select the station you want to listen to, the live station is at the top of the schedule list.
 From here you you  start listening or add the station to your favourites.
 
-When you listen to a live station, the plugin provides the currently broadcast programme as a "track" to your squeezebox player.  Details about the current programe are displayed as if it were a "track".  Also, all the standard controls are available to navigate around the programme, including rewinding/seeking.
+When you listen to a live station, the plugin provides the currently broadcast programme as a "track" to your squeezebox player.  Details about the current programe are displayed as if it were a "track".  You can pause and rewind live radio in the context of the current programme.  You can do this using the standard LMS controls,
+
 ![Live Radio Controls](images/live_new.png)
 On your radio or controller you can :
 
@@ -86,6 +87,9 @@ Selecting this will open the Spotify track in the Spotty plugin.
 From the info (context menu) when playing an on demand audio stream you can access:
 * The "Tracklist" (if available) of the current programme.
 * You can "Bookmark Episode" of the currenlty playing stream, it will then be accessable from "Bookmarks" in the My Sounds menu.
+
+If listening to a live radio station you can:
+* Select "Station Schedule" to see the current station for the currently playing live station.
 
 ### Preferences
 There are a set of preference choices available on the Advanced->BBC Sounds settings on the LMS settings : 
