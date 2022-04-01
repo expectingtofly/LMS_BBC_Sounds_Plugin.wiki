@@ -43,15 +43,17 @@ The following highlights information specific to BBC Sounds on LMS :
 You can access live radio by selecting "Stations and Schedules from the top menu.  Select the station you want to listen to, the live station is at the top of the schedule list.
 From here you you  start listening or add the station to your favourites.
 
-When you listen to a live station, the plugin provides the currently broadcast programme as a "track" to your squeezebox player.  Details about the current programe are displayed as if it were a "track".  You can pause and rewind live radio within the current live programme.  You can do this using the standard LMS controls.
+When you listen to a live station, the plugin provides the currently broadcast programme as a "track" to your squeezebox player.  Details about the current programe are displayed as if it were a "track".  You can pause and rewind live radio within the current live programme. You can also skip back to preceding live programmes to previous live programmes You can do this using the standard LMS controls.
 
 ![Live Radio Controls](images/live_new.png)
 
 On your radio or controller you can :
 
-* press "<<" to start listening at the start of the current programme
-* Press ">>" to return to the live.
-* Pres the rewind button (or fast forward) to seek a specific point in the current programme that is being broadcast.
+* Press "<<" to start listening at the start of the current programme
+* Press "<<" twice to skip back to the preceding live programme.  You can skip back up to a live programme up to 5 hours in the past.
+* Press ">>" to return to the live.   If you have skipped back to a preceding live programme ">>" will skip forward to the start of the next programme.
+* Press the rewind button (or fast forward) to seek a specific point in the current programme that is being broadcast.
+* You can seek to a specific poing in the past of the current programme using the standard seek controls of your controller.
 * Pressing pause will pause the current live broadcast, un-pausing will continue listening from the point you paused.
 * Pressing :thumbsup: (thumbs up) will bookmark the programme for listening to later from your My Sounds->Bookmarks list.
 
