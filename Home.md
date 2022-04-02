@@ -52,8 +52,8 @@ On your radio or controller you can :
 * Press "<<" to start listening at the start of the current programme.
 * Press "<<" twice to skip back to the preceding live programme.  You can skip back up to a live programme up to 5 hours in the past.
 * Press ">>" to return to the live.   If you have skipped back to a preceding live programme, ">>" will skip forward to the start of the next programme.
-* Press the rewind button (or fast forward) to seek a specific point in the current programme that is being broadcast.
-* You can seek to a specific poing in the past of the current programme using the standard seek controls of your controller.
+* Press and hold the rewind button (or fast forward) to seek a specific point in the current programme that is being broadcast.
+* You can seek to a specific point in the past of the current programme using the standard seek bar/controls of your controller.
 * Pressing pause will pause the current live broadcast, un-pausing will continue listening from the point you paused.
 * Pressing :thumbsup: (thumbs up) will bookmark the programme for listening to later from your My Sounds->Bookmarks list.
 
