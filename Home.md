@@ -7,8 +7,8 @@ The BBC Sounds plugin aims to provide the BBC Sounds experience on your Squeezeb
 * Access to all the live networks.  National and Local
 * Access to 30 day schedules for catch up listening on all networks
 * Access to the "Daily Picks" and promoted content
-* Access to the Featured Podcasts section
-* Access to the Music Mixes categorised by "mood"
+* Access to the Podcasts (spoken word) section
+* Access to the Music section
 * A list of Recommended listening based on your account
 * Browsing of content by category
 
@@ -20,7 +20,7 @@ You will need an LMS installation of version 7.9.1 or higher (7.9.3 recommended)
 The plugin can be installed from the standard list of "3rd Party Plugins".  You can install plugins from the "plugins" sections of settings (typically `http://<your server>:9000/settings/index.html` ) of your LMS installation.  
 Alternatively,  if you use the [Material Skin](https://github.com/CDrummond/lms-material), by selecting Server Settings (ctrl + e) and selecting plugins. 
 
-Once installed BBC Sounds will be available from the "My Apps" section in the menu on your Squeezebox controller
+Once installed BBC Sounds will be available from the "My Apps" section in the menu on your chosen controller.
 
 ### Logging In
 
@@ -96,7 +96,7 @@ If listening to a live radio station you can:
 
 ### Preferences
 There are a set of preference choices available on the Advanced->BBC Sounds settings on the LMS settings : 
-![Preferences](images/preferences_new.png)
+![Preferences](images/preferences_homemenu.png)
 * Menu Location :  This enables you to move BBC Sounds to the "Radio" menu.  The default is the "My Apps" menu.
 * Track Information Display : You can control what is displayed in each of the 3 lines of the now playing screen.  Each line can contain one of these items, selectable from a drop down list:
 
@@ -121,6 +121,7 @@ There are a set of preference choices available on the Advanced->BBC Sounds sett
 * Now Playing Buttons :  Selecting this will provide bookmark and subscribe buttons on the now playing screen of your controller as a :thumbsup: and :heart: respectively.  This is on by default.
 * Playable Item Menu Behaviour : Selecting this will enable any playable item that is navigated to within the plugin menu will be seen as playable by your controller and the controller should present a play or add to playlist option on the item.  This removes the need to go into the items play menu and selecting "play" to play the item. This is off by default.
 ![Playable Item](images/playableitem.png)
+* Home Menu Items : You can customize which menu items appear in the top level menu.  Some items cannot be removed.
 * Clear Search History :  Selecting this and pressing save settings will clear the entire search history from the search menu
 * Advanced settings :  See below for troubleshooting to see if you need to make any changes within the advanced settings area.
 
@@ -142,7 +143,7 @@ If your player is having problem with the (slightly) unusual sample rate of 4800
 You can also ask for help [on the forum](https://forums.slimdevices.com/showthread.php?113045-Announce-BBC-Sounds-Plugin).
 
 ## Donations
-The BBC Sounds LMS plugin is completely free and open source, it has been developed for fun and my own use, with the hope it would be useful to others.  No donation is expected.   However, if you find it useful and would like to, you can buy me a coffee via the link below:
+The BBC Sounds LMS plugin is completely free and open source, it has been developed for fun and my own use, with the hope it would be useful to others.  No donation is expected.   However, if you find it useful and would like to contribute to the development, you can buy me a coffee via the link below:
 
 [![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/X8X02V4LF)
 
