@@ -1,6 +1,6 @@
 # BBC Sounds Plugin for Logitech Media Server (LMS)
 ## What is the BBC Sounds Plugin?
-The BBC Sounds plugin aims to provide the BBC Sounds experience on your Squeezebox devices.   It provides the following BBC Sounds services :
+The BBC Sounds plugin provides the complete BBC Sounds experience on your Squeezebox/LMS devices.   It provides the following BBC Sounds services :
 
 * Search of BBC Sounds archive
 * Access to "My Sounds"
