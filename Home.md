@@ -33,7 +33,7 @@ To log into the plugin go to the advanced section of settings (typically `http:/
 
 Alternatively, on the Material Skin, you can select BBC Sounds from the plugin section of "Server settings"  (ctrl + e).
 
-The BBC servers provides the plugin with a token that will be valid for a couple of years.  Your credentials are only used for the initial login and are not stored, so you will need to login again when that token expires.
+The BBC servers provides the plugin with a token that will be valid for a couple of years.  Your credentials are only used for the initial login and are not stored, so you may need to login again when that token expires.
 
 ## Listening to Content
 Once you are up and running you can explore the BBC sounds menus to find content to listen to.  The organisation of the menu should be familiar to you if you have used the [BBC Sounds Website](https://www.bbc.co.uk/sounds) or the BBC Sounds mobile app.
@@ -50,7 +50,7 @@ When you listen to a live station, the plugin provides the currently broadcast p
 On your radio or controller you can :
 
 * Press "<<" to start listening at the start of the current programme.
-* Press "<<" twice to skip back to the preceding live programme.  You can skip back up to a live programme up to 5 hours in the past.
+* Press "<<" twice to skip back to the preceding live programme.  You can skip back up to a live programme up to 6 hours in the past.
 * Press ">>" to return to the live.   If you have skipped back to a preceding live programme, ">>" will skip forward to the start of the next programme.
 * Press and hold the rewind button (or fast forward) to seek a specific point in the current programme that is being broadcast.
 * You can seek to a specific point in the past of the current programme using the standard seek bar/controls of your controller.
@@ -79,44 +79,35 @@ Selecting a playable item results in the following menu:
 
 When playing any on-demand audio, the plugin sends "heartbeat" information to your BBC account every minute or so, allowing you to have a record of what you have played, and be able to continue listening if you stop part way through.  This can be seen in the "Continue Listening" menu in "My Sounds".  You can also continue listening by accessing "Continue Listening" on the website or BBC Sounds mobile app.  This is also true of programmes listened to on the website/app, you can continue listening on LMS from the same menu.
 
-## Other Features
-### Spotify Link
-Sometimes the BBC provides a spotify link to the currently playing music.  If it does, and you have the [Spotty Plugin](https://github.com/michaelherger/Spotty-Plugin) installed, then there is a context menu will be available of "BBC Sounds Now Playing on Spotify"
-![Live Radio Controls](images/spotify.png)
-
-Selecting this will open the Spotify track in the Spotty plugin.
-
 ### Info Menu
 From the info (context menu) when playing an on demand audio stream you can access:
-* The "Tracklist" (if available) of the current programme.
+* The "Tracklist" (if available) of the current programme. Selecting a track will skip/rewind to that track.
 * You can "Bookmark Episode" of the currenlty playing stream, it will then be accessable from "Bookmarks" in the My Sounds menu.
+*Sometimes the BBC provides a spotify link to the currently playing music.  If it does, and you have the [Spotty Plugin](https://github.com/michaelherger/Spotty-Plugin) installed, then there is a context menu will be available of "BBC Sounds Now Playing on Spotify"
 
 If listening to a live radio station you can:
 * Select "Station Schedule" to see the current station for the currently playing live station.
+* Live Tracklist will show up to the last 10 tracks played on the currentlyy playing station.  Selecting a track will rewind/skip live radio to that track.
+
+![Info menu](images/infomenu.png)
 
 ### Preferences
 There are a set of preference choices available on the Advanced->BBC Sounds settings on the LMS settings : 
 ![Preferences](images/preferences_homemenu.png)
 * Menu Location :  This enables you to move BBC Sounds to the "Radio" menu.  The default is the "My Apps" menu.
-* Track Information Display : You can control what is displayed in each of the 3 lines of the now playing screen.  Each line can contain one of these items, selectable from a drop down list:
+* Track Information Display : You can control what is displayed in each of the 3 lines of the now playing screen.  Each line can contain one of these items, selectable from a drop down list.  You can independantly set what is displayed for when a track is playing.
+The following can be selected on each line for when a track is not playing :
+* Programme Title
+* Programme Description
+* Station Name
+* Blank
 
-  |Option |Description|
-  |-------|-------------|
-  |Programme title alternating with track playing| Displays the programme title alternating with the current track title around every 30 seconds.  When no track is playing the programme title will be displayed.|
-  |Programme title, track title when track playing |Displays the Programme title when no track is playing, the track title will be displayed for the duration a track is playing.|
-  |Programme title only| The programme title only will be displayed in the line|
-  |Track title only| The track title only will be displayed in the line.  When no track is playing the line will be blank.|
-  |Programme description| The programme description will be displayed in the line.|
-  |Blank| The display line will be left blank.|
+Additionally the following can be sected from when a track is playing :
+* Track title only
+* [Track] by [Artist]
+* Artist
 
-
-* There is also an option to control the image that is displayed when a programme is displayed: 
-
-  |Option|Description|
-  |------|------------|
-  |Programme image only| The programme image is always displayed when the programme is playing|
-  |Programme image alternating with track image| Displays the programme image alternating with the current track image around every 30 seconds.  When no track is playing the programme image will be displayed.|
-  |Programme image, track image when track playing | Displays the programme image when no track is playing, the track image will be displayed for the duration a track is playing.|
+Additionally, you can select which image is show when a track is playing, either the programme image or the track image.
 
 * Now Playing Buttons :  Selecting this will provide bookmark and subscribe buttons on the now playing screen of your controller as a :thumbsup: and :heart: respectively.  This is on by default.
 * Playable Item Menu Behaviour : Selecting this will enable any playable item that is navigated to within the plugin menu will be seen as playable by your controller and the controller should present a play or add to playlist option on the item.  This removes the need to go into the items play menu and selecting "play" to play the item. This is off by default.
@@ -146,6 +137,8 @@ You can also ask for help [on the forum](https://forums.slimdevices.com/showthre
 The BBC Sounds LMS plugin is completely free and open source, it has been developed for fun and my own use, with the hope it would be useful to others.  No donation is expected.   However, if you find it useful and would like to contribute to the development, you can buy me a coffee via the link below:
 
 [![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/X8X02V4LF)
+
+(c) Stuart McLean  stu@expectingtofly.co.uk
 
 
 
