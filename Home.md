@@ -1,4 +1,4 @@
-# BBC Sounds Plugin for Logitech Media Server (LMS)
+# BBC Sounds Plugin for Lyrion Media Server (LMS
 ## What is the BBC Sounds Plugin?
 The BBC Sounds plugin provides the complete BBC Sounds experience on your Squeezebox/LMS devices.   It provides the following BBC Sounds services :
 
@@ -15,7 +15,8 @@ The BBC Sounds plugin provides the complete BBC Sounds experience on your Squeez
 ## Getting Started
 
 ### Installing
-You will need an LMS installation of version 7.9.1 or higher (7.9.3 recommended)
+You will need an LMS installation of version 7.9.1 or higher.
+I strongly suggest that you run at least the latest stable version of LMS, Currently 8.5.1.
 
 The plugin can be installed from the standard list of "3rd Party Plugins".  You can install plugins from the "plugins" sections of settings (typically `http://<your server>:9000/settings/index.html` ) of your LMS installation.  
 Alternatively,  if you use the [Material Skin](https://github.com/CDrummond/lms-material), by selecting Server Settings (ctrl + e) and selecting plugins. 
