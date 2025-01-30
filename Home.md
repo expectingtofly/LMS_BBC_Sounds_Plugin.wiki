@@ -1,22 +1,22 @@
-# BBC Sounds Plugin for Lyrion Media Server (LMS
+# BBC Sounds Plugin for Lyrion Media Server (LMS)
 ## What is the BBC Sounds Plugin?
-The BBC Sounds plugin provides the complete BBC Sounds experience on your Squeezebox/LMS devices.   It provides the following BBC Sounds services :
+The BBC Sounds plugin provides the complete BBC Sounds experience on your LMS (Lyrio Music Server)/Squeezebox devices.   It provides the following BBC Sounds services :
 
-* Search of BBC Sounds archive
+* Access to all the live radio.  National and Local.  With rewind and pause of live radio.
 * Access to "My Sounds"
-* Access to all the live networks.  National and Local
 * Access to 30 day schedules for catch up listening on all networks
 * Access to the "Daily Picks" and promoted content
 * Access to the Podcasts (spoken word) section
 * Access to the Music section
 * A list of Recommended listening based on your account
 * Browsing of content by category
+* Search of BBC Sounds archive
 
 ## Getting Started
 
 ### Installing
 You will need an LMS installation of version 7.9.1 or higher.
-I strongly suggest that you run at least the latest stable version of LMS, Currently 8.5.1.
+I strongly suggest that you run at least the latest stable version of LMS, Currently 9.0
 
 The plugin can be installed from the standard list of "3rd Party Plugins".  You can install plugins from the "plugins" sections of settings (typically `http://<your server>:9000/settings/index.html` ) of your LMS installation.  
 Alternatively,  if you use the [Material Skin](https://github.com/CDrummond/lms-material), by selecting Server Settings (ctrl + e) and selecting plugins. 
