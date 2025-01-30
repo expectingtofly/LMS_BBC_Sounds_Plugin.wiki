@@ -1,4 +1,4 @@
-# BBC Sounds Plugin for Lyrion Media Server (LMS)
+# BBC Sounds Plugin for Lyrion Music Server (LMS)
 ## What is the BBC Sounds Plugin?
 The BBC Sounds plugin provides the complete BBC Sounds experience on your LMS (Lyrio Music Server)/Squeezebox devices.   It provides the following BBC Sounds services :
 
